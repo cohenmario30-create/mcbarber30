@@ -1,0 +1,133 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;MC Barber 30 | Barbería&lt;/title&gt;
+  &lt;style&gt;
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background-color: #111111;
+      color: #f5f5f5;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+      text-align: center;
+      padding: 60px 20px;
+      border-bottom: 3px solid #d4af37;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.1rem;
+      color: #cccccc;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #d4af37;
+      color: #111111;
+      padding: 12px 28px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background-color 0.2s;
+    }
+    .btn:hover { background-color: #e6c453; }
+    main {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    section { margin-bottom: 48px; }
+    h2 {
+      font-size: 1.6rem;
+      color: #d4af37;
+      border-bottom: 1px solid #333;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+    .servicio {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px dashed #333;
+    }
+    .servicio span:last-child {
+      color: #d4af37;
+      font-weight: bold;
+    }
+    .info-box {
+      background-color: #1b1b1b;
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid #d4af37;
+    }
+    .info-box p { margin-bottom: 8px; }
+    .info-box a { color: #d4af37; text-decoration: none; }
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      background-color: #0a0a0a;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;MC BARBER 30&lt;/h1&gt;
+    &lt;p&gt;Cortes clásicos, fades modernos y cuidado de barba&lt;/p&gt;
+    &lt;a class="btn" href="https://wa.me/584000000000?text=Hola,%20quiero%20agendar%20una%20cita%20en%20MC%20Barber%2030" target="_blank"&gt;Agendar por WhatsApp&lt;/a&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;section id="servicios"&gt;
+      &lt;h2&gt;Servicios y Precios&lt;/h2&gt;
+      &lt;div class="servicio"&gt;
+        &lt;span&gt;Corte clásico / Fade&lt;/span&gt;
+        &lt;span&gt;$8&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class="servicio"&gt;
+        &lt;span&gt;Corte + Barba&lt;/span&gt;
+        &lt;span&gt;$12&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class="servicio"&gt;
+        &lt;span&gt;Arreglo y perfilado de barba&lt;/span&gt;
+        &lt;span&gt;$5&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class="servicio"&gt;
+        &lt;span&gt;Diseño / Líneas&lt;/span&gt;
+        &lt;span&gt;$3&lt;/span&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id="horario"&gt;
+      &lt;h2&gt;Horario de Atención&lt;/h2&gt;
+      &lt;div class="info-box"&gt;
+        &lt;p&gt;&lt;strong&gt;Lunes a Sábado:&lt;/strong&gt; 9:00 AM - 7:00 PM&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Domingo:&lt;/strong&gt; Con cita previa&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id="contacto"&gt;
+      &lt;h2&gt;Ubicación y Contacto&lt;/h2&gt;
+      &lt;div class="info-box"&gt;
+        &lt;p&gt;&lt;strong&gt;Dirección:&lt;/strong&gt; Tu dirección aquí, Maracaibo&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;WhatsApp:&lt;/strong&gt; &lt;a href="https://wa.me/584000000000" target="_blank"&gt;+58 400-0000000&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;&lt;strong&gt;Instagram:&lt;/strong&gt; &lt;a href="https://instagram.com/tu_usuario" target="_blank"&gt;@tu_usuario&lt;/a&gt;&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;© 2026 MC Barber 30. Todos los derechos reservados.&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
